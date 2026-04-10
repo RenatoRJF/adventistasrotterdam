@@ -1,4 +1,5 @@
-import { Play, Video, Youtube } from "lucide-react";
+import { Play, Video } from "lucide-react";
+import { YoutubeIcon } from "./social-icons";
 
 const sideVideos = [
   { title: "Estudo de Escola Sabatina: O Grande Conflito", meta: "Série • 45 min" },
@@ -17,7 +18,7 @@ export function Videos() {
             <p className="text-slate-400 text-sm">Assista aos nossos cultos semanais e estudos especiais.</p>
           </div>
           <a href="#" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white text-sm font-medium transition-colors border border-white/10 backdrop-blur-md">
-            <Youtube className="text-red-500" size={18} /> Visitar Canal
+            <YoutubeIcon className="text-red-500" size={18} /> Visitar Canal
           </a>
         </div>
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">

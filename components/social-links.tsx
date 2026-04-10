@@ -1,9 +1,10 @@
-import { Instagram, Youtube, Facebook, Music } from "lucide-react";
+import { Music } from "lucide-react";
+import { InstagramIcon, YoutubeIcon, FacebookIcon } from "./social-icons";
 
 const links = [
-  { icon: Instagram, label: "Instagram", hoverBorder: "hover:border-blue-300", hoverText: "hover:text-blue-600" },
-  { icon: Youtube, label: "YouTube", hoverBorder: "hover:border-red-300", hoverText: "hover:text-red-600" },
-  { icon: Facebook, label: "Facebook", hoverBorder: "hover:border-blue-300", hoverText: "hover:text-blue-600" },
+  { icon: InstagramIcon, label: "Instagram", hoverBorder: "hover:border-blue-300", hoverText: "hover:text-blue-600" },
+  { icon: YoutubeIcon, label: "YouTube", hoverBorder: "hover:border-red-300", hoverText: "hover:text-red-600" },
+  { icon: FacebookIcon, label: "Facebook", hoverBorder: "hover:border-blue-300", hoverText: "hover:text-blue-600" },
   { icon: Music, label: "Spotify (Coro)", hoverBorder: "hover:border-emerald-300", hoverText: "hover:text-emerald-600" },
 ];
 

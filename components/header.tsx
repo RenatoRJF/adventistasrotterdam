@@ -2,7 +2,8 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { Instagram, Youtube, Facebook, Menu } from "lucide-react";
+import { Menu } from "lucide-react";
+import { InstagramIcon, YoutubeIcon, FacebookIcon } from "./social-icons";
 
 export function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -39,9 +40,9 @@ export function Header() {
 
         <div className="flex items-center gap-4">
           <div className="hidden lg:flex items-center gap-3 pr-4 border-r border-slate-200">
-            <a href="#" className="text-slate-400 hover:text-blue-600 transition-colors" aria-label="Instagram"><Instagram size={20} /></a>
-            <a href="#" className="text-slate-400 hover:text-blue-600 transition-colors" aria-label="YouTube"><Youtube size={20} /></a>
-            <a href="#" className="text-slate-400 hover:text-blue-600 transition-colors" aria-label="Facebook"><Facebook size={20} /></a>
+            <a href="#" className="text-slate-400 hover:text-blue-600 transition-colors" aria-label="Instagram"><InstagramIcon size={20} /></a>
+            <a href="#" className="text-slate-400 hover:text-blue-600 transition-colors" aria-label="YouTube"><YoutubeIcon size={20} /></a>
+            <a href="#" className="text-slate-400 hover:text-blue-600 transition-colors" aria-label="Facebook"><FacebookIcon size={20} /></a>
           </div>
           <Link href="/#visitar" className="hidden sm:inline-flex items-center justify-center h-10 px-5 rounded-full bg-slate-900 text-white text-sm font-medium hover:bg-blue-600 transition-all shadow-[0_4px_14px_0_rgb(0,0,0,10%)] hover:shadow-[0_6px_20px_rgba(37,99,235,0.23)] hover:-translate-y-0.5">
             Planear Visita

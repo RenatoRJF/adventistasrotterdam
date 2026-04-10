@@ -1,4 +1,5 @@
-import { Instagram, Camera, ArrowLeft, ArrowRight } from "lucide-react";
+import { Camera, ArrowLeft, ArrowRight } from "lucide-react";
+import { InstagramIcon } from "./social-icons";
 
 const posts = [
   { bg: "bg-slate-200", caption: "Sábado abençoado com a nossa juventude!", time: "Há 1 dia" },
@@ -24,7 +25,7 @@ export function InstagramFeed() {
               <div className={`absolute inset-0 ${post.bg}`} />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-slate-900/20 to-transparent opacity-70 group-hover:opacity-90 transition-opacity duration-300" />
               <div className="absolute inset-0 flex items-center justify-center">
-                <Instagram className="text-white opacity-0 group-hover:opacity-100 scale-75 group-hover:scale-100 transition-all duration-300 drop-shadow-md" size={48} />
+                <InstagramIcon className="text-white opacity-0 group-hover:opacity-100 scale-75 group-hover:scale-100 transition-all duration-300 drop-shadow-md" size={48} />
               </div>
               <div className="absolute bottom-6 left-6 right-6 text-white translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300">
                 <p className="text-sm font-medium line-clamp-2 leading-snug">{post.caption}</p>

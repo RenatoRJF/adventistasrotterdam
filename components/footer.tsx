@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { Instagram, Youtube, Facebook, MapPin, Mail, Phone } from "lucide-react";
+import { MapPin, Mail, Phone } from "lucide-react";
+import { InstagramIcon, YoutubeIcon, FacebookIcon } from "./social-icons";
 
 export function Footer() {
   return (
@@ -13,9 +14,9 @@ export function Footer() {
             </Link>
             <p className="text-sm leading-relaxed mb-6">Uma comunidade de língua portuguesa em Roterdão, dedicada a amar a Deus, amar as pessoas e preparar o mundo para o breve retorno de Jesus Cristo.</p>
             <div className="flex items-center gap-4">
-              <a href="#" className="text-slate-500 hover:text-blue-400 transition-colors" aria-label="Instagram"><Instagram size={20} /></a>
-              <a href="#" className="text-slate-500 hover:text-blue-400 transition-colors" aria-label="YouTube"><Youtube size={20} /></a>
-              <a href="#" className="text-slate-500 hover:text-blue-400 transition-colors" aria-label="Facebook"><Facebook size={20} /></a>
+              <a href="#" className="text-slate-500 hover:text-blue-400 transition-colors" aria-label="Instagram"><InstagramIcon size={20} /></a>
+              <a href="#" className="text-slate-500 hover:text-blue-400 transition-colors" aria-label="YouTube"><YoutubeIcon size={20} /></a>
+              <a href="#" className="text-slate-500 hover:text-blue-400 transition-colors" aria-label="Facebook"><FacebookIcon size={20} /></a>
             </div>
           </div>
           <div>
