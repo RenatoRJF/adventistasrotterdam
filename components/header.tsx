@@ -1,0 +1,54 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import Link from "next/link";
+import { Instagram, Youtube, Facebook, Menu } from "lucide-react";
+
+export function Header() {
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    function onScroll() {
+      setScrolled(window.scrollY > 20);
+    }
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  return (
+    <header
+      className={`fixed top-0 w-full z-50 backdrop-blur-xl border-b border-blue-50 transition-all duration-300 ${
+        scrolled ? "bg-white/90 shadow-sm" : "bg-white/70"
+      }`}
+    >
+      <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+        <Link href="/" className="flex items-center gap-2 group">
+          <span className="text-xl font-semibold tracking-[0.2em] text-slate-900 group-hover:text-blue-600 transition-colors">
+            IASD
+          </span>
+          <span className="w-1 h-1 rounded-full bg-blue-600" />
+        </Link>
+
+        <nav className="hidden md:flex items-center gap-8">
+          <Link href="/#inicio" className="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors">Início</Link>
+          <Link href="/#sobre" className="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors">Sobre</Link>
+          <Link href="/#estudos" className="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors">Estudos Bíblicos</Link>
+          <Link href="/#videos" className="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors">Vídeos</Link>
+          <Link href="/#visitar" className="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors">Visite-nos</Link>
+        </nav>
+
+        <div className="flex items-center gap-4">
+          <div className="hidden lg:flex items-center gap-3 pr-4 border-r border-slate-200">
+            <a href="#" className="text-slate-400 hover:text-blue-600 transition-colors" aria-label="Instagram"><Instagram size={20} /></a>
+            <a href="#" className="text-slate-400 hover:text-blue-600 transition-colors" aria-label="YouTube"><Youtube size={20} /></a>
+            <a href="#" className="text-slate-400 hover:text-blue-600 transition-colors" aria-label="Facebook"><Facebook size={20} /></a>
+          </div>
+          <Link href="/#visitar" className="hidden sm:inline-flex items-center justify-center h-10 px-5 rounded-full bg-slate-900 text-white text-sm font-medium hover:bg-blue-600 transition-all shadow-[0_4px_14px_0_rgb(0,0,0,10%)] hover:shadow-[0_6px_20px_rgba(37,99,235,0.23)] hover:-translate-y-0.5">
+            Planear Visita
+          </Link>
+          <button className="md:hidden text-slate-600 p-2" aria-label="Menu"><Menu size={24} /></button>
+        </div>
+      </div>
+    </header>
+  );
+}
