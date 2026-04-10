@@ -75,9 +75,9 @@ export default function KingsDay() {
             </div>
           </div>
 
-          <a href="#visitar" className="inline-flex items-center justify-center h-12 px-8 rounded-full bg-orange-500 text-white text-sm font-medium hover:bg-orange-600 transition-all shadow-[0_0_20px_rgba(249,115,22,0.3)] hover:shadow-[0_0_25px_rgba(249,115,22,0.4)]">
+          <Link href="/#visitar" className="inline-flex items-center justify-center h-12 px-8 rounded-full bg-orange-500 text-white text-sm font-medium hover:bg-orange-600 transition-all shadow-[0_0_20px_rgba(249,115,22,0.3)] hover:shadow-[0_0_25px_rgba(249,115,22,0.4)]">
             Como chegar
-          </a>
+          </Link>
         </div>
       </section>
 

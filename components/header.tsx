@@ -2,11 +2,12 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { Menu } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { InstagramIcon, YoutubeIcon, FacebookIcon } from "./social-icons";
 
 export function Header() {
   const [scrolled, setScrolled] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
     function onScroll() {
@@ -47,9 +48,44 @@ export function Header() {
           <Link href="/#visitar" className="hidden sm:inline-flex items-center justify-center h-10 px-5 rounded-full bg-slate-900 text-white text-sm font-medium hover:bg-blue-600 transition-all shadow-[0_4px_14px_0_rgb(0,0,0,10%)] hover:shadow-[0_6px_20px_rgba(37,99,235,0.23)] hover:-translate-y-0.5">
             Planear Visita
           </Link>
-          <button className="md:hidden text-slate-600 p-2" aria-label="Menu"><Menu size={24} /></button>
+          <button
+            className="md:hidden text-slate-600 p-2"
+            aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}
+            onClick={() => setMenuOpen(!menuOpen)}
+          >
+            {menuOpen ? <X size={24} /> : <Menu size={24} />}
+          </button>
         </div>
       </div>
+
+      {/* Mobile Nav */}
+      {menuOpen && (
+        <nav className="md:hidden border-t border-slate-100 bg-white/95 backdrop-blur-xl px-6 pb-6 pt-4 flex flex-col gap-4">
+          {[
+            { href: "/#inicio", label: "Início" },
+            { href: "/#sobre", label: "Sobre" },
+            { href: "/#estudos", label: "Estudos Bíblicos" },
+            { href: "/#videos", label: "Vídeos" },
+            { href: "/#visitar", label: "Visite-nos" },
+          ].map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="text-sm font-medium text-slate-700 hover:text-blue-600 transition-colors"
+              onClick={() => setMenuOpen(false)}
+            >
+              {item.label}
+            </Link>
+          ))}
+          <Link
+            href="/#visitar"
+            className="inline-flex items-center justify-center h-10 px-5 rounded-full bg-slate-900 text-white text-sm font-medium hover:bg-blue-600 transition-all mt-2"
+            onClick={() => setMenuOpen(false)}
+          >
+            Planear Visita
+          </Link>
+        </nav>
+      )}
     </header>
   );
 }
