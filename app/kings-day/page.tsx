@@ -16,7 +16,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Dia do Rei — Celebração Jovem | IASD Roterdão",
+  title: "Dia do Rei — Celebração Jovem | Adventistas Rotterdam",
   description:
     "Junte-se à nossa celebração especial do Dia do Rei com louvor jovem, mensagem inspiradora e almoço de convívio. 27 de Abril às 10h00.",
 };
@@ -68,7 +68,7 @@ export default function KingsDay() {
               <Clock size={18} className="text-orange-400" />A partir das 10h00
             </div>
             <div className="flex items-center gap-2 text-sm text-slate-300 bg-white/10 px-5 py-2.5 rounded-lg backdrop-blur-sm border border-white/10">
-              <MapPin size={18} className="text-orange-400" />IASD Roterdão
+              <MapPin size={18} className="text-orange-400" />Adventistas Rotterdam
             </div>
             <div className="flex items-center gap-2 text-sm text-slate-300 bg-white/10 px-5 py-2.5 rounded-lg backdrop-blur-sm border border-white/10">
               <Users size={18} className="text-orange-400" />Aberto a todos
@@ -111,7 +111,7 @@ export default function KingsDay() {
       {/* CTA */}
       <section className="py-16 bg-orange-50 border-y border-orange-100">
         <div className="max-w-3xl mx-auto px-6 text-center">
-          <h2 className="text-2xl font-semibold tracking-tight text-slate-900 mb-4">Traga a sua família e amigos!</h2>
+          <h2 className="text-2xl font-semibold tracking-tight text-slate-900 mb-4">Traga sua família e amigos!</h2>
           <p className="text-base text-slate-600 mb-8 leading-relaxed">Todos são bem-vindos. Não precisa de inscrição — basta aparecer e desfrutar de um dia especial em comunidade.</p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link href="/#visitar" className="inline-flex items-center justify-center gap-2 h-12 px-8 rounded-full bg-orange-500 text-white text-sm font-medium hover:bg-orange-600 transition-all shadow-sm">

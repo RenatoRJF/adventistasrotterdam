@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
-import { InstagramIcon, YoutubeIcon, FacebookIcon } from "./social-icons";
+import { InstagramIcon, FacebookIcon } from "./social-icons";
 
 export function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -25,28 +25,24 @@ export function Header() {
     >
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2 group">
-          <span className="text-xl font-semibold tracking-[0.2em] text-slate-900 group-hover:text-blue-600 transition-colors">
-            IASD
+          <span className="text-base sm:text-lg font-semibold tracking-tight text-slate-900 group-hover:text-blue-600 transition-colors whitespace-nowrap">
+            Adventistas Rotterdam
           </span>
-          <span className="w-1 h-1 rounded-full bg-blue-600" />
+          <span className="w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0" />
         </Link>
 
         <nav className="hidden md:flex items-center gap-8">
           <Link href="/#inicio" className="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors">Início</Link>
           <Link href="/#sobre" className="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors">Sobre</Link>
-          <Link href="/#estudos" className="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors">Estudos Bíblicos</Link>
-          <Link href="/#videos" className="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors">Vídeos</Link>
-          <Link href="/#visitar" className="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors">Visite-nos</Link>
         </nav>
 
         <div className="flex items-center gap-4">
           <div className="hidden lg:flex items-center gap-3 pr-4 border-r border-slate-200">
-            <a href="#" className="text-slate-400 hover:text-blue-600 transition-colors" aria-label="Instagram"><InstagramIcon size={20} /></a>
-            <a href="#" className="text-slate-400 hover:text-blue-600 transition-colors" aria-label="YouTube"><YoutubeIcon size={20} /></a>
-            <a href="#" className="text-slate-400 hover:text-blue-600 transition-colors" aria-label="Facebook"><FacebookIcon size={20} /></a>
+            <a href="https://www.instagram.com/adventistasrotterdam/" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-blue-600 transition-colors" aria-label="Instagram"><InstagramIcon size={20} /></a>
+            <a href="https://www.facebook.com/AdventistasRotterdam/" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-blue-600 transition-colors" aria-label="Facebook"><FacebookIcon size={20} /></a>
           </div>
           <Link href="/#visitar" className="hidden sm:inline-flex items-center justify-center h-10 px-5 rounded-full bg-slate-900 text-white text-sm font-medium hover:bg-blue-600 transition-all shadow-[0_4px_14px_0_rgb(0,0,0,10%)] hover:shadow-[0_6px_20px_rgba(37,99,235,0.23)] hover:-translate-y-0.5">
-            Planear Visita
+            Planejar Visita
           </Link>
           <button
             className="md:hidden text-slate-600 p-2"
@@ -64,9 +60,6 @@ export function Header() {
           {[
             { href: "/#inicio", label: "Início" },
             { href: "/#sobre", label: "Sobre" },
-            { href: "/#estudos", label: "Estudos Bíblicos" },
-            { href: "/#videos", label: "Vídeos" },
-            { href: "/#visitar", label: "Visite-nos" },
           ].map((item) => (
             <Link
               key={item.href}
@@ -82,7 +75,7 @@ export function Header() {
             className="inline-flex items-center justify-center h-10 px-5 rounded-full bg-slate-900 text-white text-sm font-medium hover:bg-blue-600 transition-all mt-2"
             onClick={() => setMenuOpen(false)}
           >
-            Planear Visita
+            Planejar Visita
           </Link>
         </nav>
       )}

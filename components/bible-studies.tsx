@@ -5,7 +5,7 @@ const studies = [
   { icon: Eye, title: "Profecias Bíblicas", description: "Um estudo profundo dos livros de Daniel e Apocalipse para os nossos dias.", cta: "Inscrever-se", featured: false },
   { icon: Home, title: "Família e Relacionamentos", description: "Princípios bíblicos para casamentos fortes e educação de filhos.", cta: "Inscrever-se", featured: false },
   { icon: HeartHandshake, title: "Esperança Viva", description: "Como encontrar paz mental e esperança em tempos de crise e ansiedade.", cta: "Inscrever-se", featured: false },
-  { icon: BookMarked, title: "Crenças Adventistas", description: "Conheça as 28 crenças fundamentais da Igreja Adventista do Sétimo Dia.", cta: "Inscrever-se", featured: false },
+  { icon: BookMarked, title: "Crenças Adventistas", description: "Conheça as 28 crenças fundamentais da Comunidade Adventista do Sétimo Dia.", cta: "Inscrever-se", featured: false },
   { icon: Users, title: "Pequenos Grupos", description: "Junte-se a um grupo nas casas para oração e estudo comunitário.", cta: "Encontrar Grupo", featured: true },
 ];
 

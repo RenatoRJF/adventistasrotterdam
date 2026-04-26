@@ -8,9 +8,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "IASD Roterdão | Comunidade de Língua Portuguesa",
+  title: "Adventistas Rotterdam | Comunidade de Língua Portuguesa",
   description:
-    "Igreja Adventista do Sétimo Dia de língua portuguesa em Roterdão, Holanda. Estudos bíblicos, cultos ao sábado e uma comunidade acolhedora.",
+    "Comunidade Adventista do Sétimo Dia de língua portuguesa em Rotterdam, Holanda. Estudos bíblicos, cultos aos sábados e uma comunidade acolhedora.",
 };
 
 export default function RootLayout({
@@ -19,7 +19,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt" className={`${inter.variable} antialiased`}>
+    <html lang="pt-BR" className={`${inter.variable} antialiased`}>
       <body className="min-h-full flex flex-col selection:bg-blue-100 selection:text-blue-900 overflow-x-hidden">
         {children}
       </body>
